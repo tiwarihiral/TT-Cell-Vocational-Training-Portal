@@ -1,0 +1,16 @@
+Django>=5.0,<6.0
+djangorestframework>=3.14,<3.16
+pymongo>=3.12,<4.0
+mongoengine>=0.27,<0.29
+PyJWT>=2.8,<3.0
+cryptography>=41.0,<43.0
+bcrypt>=4.1,<4.2
+django-cors-headers>=4.3,<4.5
+django-ratelimit>=4.0,<4.2
+python-dotenv>=1.0,<1.1
+pytest>=8.0,<8.3
+pytest-django>=4.8,<4.10
+mongomock>=4.3,<4.5
+
+# System Dependencies (Required for production deployment/HTTPS)
+# nginx (install via system package manager: apt install nginx)

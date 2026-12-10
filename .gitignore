@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+ttcell/node_modules/
+venv/
+ttc_backend/venv/
+
+# Production build outputs
+dist/
+ttcell/dist/
+build/
+ttcell/build/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+ttc_backend/.env
+ttc_backend/.env.*
+
+# Databases
+*.sqlite3
+db.sqlite3
+ttc_backend/db.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+ttc_backend/.pytest_cache/
+.coverage
+htmlcov/
+
+# Keys / PEM files (JWT Keys)
+*.pem
+ttc_backend/*.pem
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
